@@ -1,6 +1,6 @@
 {
-  "fecha": "9 de December de 2026",
-  "hora": "19:58",
+  "fecha": "10 de December de 2026",
+  "hora": "21:57",
   "cotos": [
     {
       "name": "Anglès – El Pasteral",
@@ -20,23 +20,17 @@
       ],
       "temporada": null,
       "vedaExtra": null,
-      "caudal": 6.3,
-      "embalseNivel": 86.1,
+      "caudal": 4.6,
+      "embalseNivel": 86.7,
       "status": "green",
       "badge": "Pescable",
-      "nota": "Condicions òptimes · 6.3 m³/s · Susqueda al 86.1%",
+      "nota": "Condicions òptimes · 4.6 m³/s · Susqueda al 86.7%",
       "aquesta_setmana_kg": null,
       "propera_setmana_kg": null,
       "propera_repoblacio": null,
       "propera_kg": null,
       "recurrencia": null,
-      "setmanes": [
-        [
-          "07/09/2026",
-          "13/09/2026",
-          100
-        ]
-      ]
+      "setmanes": []
     },
     {
       "name": "Alfarràs",
@@ -56,38 +50,17 @@
       ],
       "temporada": null,
       "vedaExtra": "3er_martes",
-      "caudal": 5.6,
-      "embalseNivel": 45.7,
+      "caudal": 5.3,
+      "embalseNivel": 45.6,
       "status": "green",
       "badge": "Pescable",
-      "nota": "Condicions òptimes · 5.6 m³/s · Canelles al 45.7%",
+      "nota": "Condicions òptimes · 5.3 m³/s · Canelles al 45.6%",
       "aquesta_setmana_kg": null,
       "propera_setmana_kg": null,
       "propera_repoblacio": null,
       "propera_kg": null,
-      "recurrencia": "semanal",
-      "setmanes": [
-        [
-          "31/08/2026",
-          "06/09/2026",
-          100
-        ],
-        [
-          "07/09/2026",
-          "13/09/2026",
-          150
-        ],
-        [
-          "08/09/2026",
-          "20/09/2026",
-          100
-        ],
-        [
-          "21/09/2026",
-          "27/09/2026",
-          100
-        ]
-      ]
+      "recurrencia": null,
+      "setmanes": []
     },
     {
       "name": "Pedret",
@@ -117,13 +90,7 @@
       "propera_repoblacio": null,
       "propera_kg": null,
       "recurrencia": null,
-      "setmanes": [
-        [
-          "07/09/2026",
-          "13/09/2026",
-          100
-        ]
-      ]
+      "setmanes": []
     },
     {
       "name": "Oliana",
@@ -141,11 +108,11 @@
       "descanso": [],
       "temporada": null,
       "vedaExtra": null,
-      "caudal": 4.5,
-      "embalseNivel": 69.0,
+      "caudal": 4.2,
+      "embalseNivel": 69.1,
       "status": "green",
       "badge": "Pescable",
-      "nota": "Condicions òptimes · 4.5 m³/s · Oliana al 69.0%",
+      "nota": "Condicions òptimes · 4.2 m³/s · Oliana al 69.1%",
       "aquesta_setmana_kg": null,
       "propera_setmana_kg": null,
       "propera_repoblacio": null,
@@ -171,23 +138,17 @@
       ],
       "temporada": null,
       "vedaExtra": null,
-      "caudal": 4.5,
-      "embalseNivel": 57.9,
+      "caudal": 4.2,
+      "embalseNivel": 58.0,
       "status": "green",
       "badge": "Pescable",
-      "nota": "Condicions òptimes · 4.5 m³/s · Rialb al 57.9%",
+      "nota": "Condicions òptimes · 4.2 m³/s · Rialb al 58.0%",
       "aquesta_setmana_kg": null,
       "propera_setmana_kg": null,
       "propera_repoblacio": null,
       "propera_kg": null,
       "recurrencia": null,
-      "setmanes": [
-        [
-          "07/09/2026",
-          "13/09/2026",
-          100
-        ]
-      ]
+      "setmanes": []
     },
     {
       "name": "Alòs de Balaguer",
@@ -205,11 +166,11 @@
       "descanso": [],
       "temporada": null,
       "vedaExtra": null,
-      "caudal": 4.5,
-      "embalseNivel": 57.9,
+      "caudal": 4.2,
+      "embalseNivel": 58.0,
       "status": "green",
       "badge": "Pescable",
-      "nota": "Condicions òptimes · 4.5 m³/s · Rialb al 57.9%",
+      "nota": "Condicions òptimes · 4.2 m³/s · Rialb al 58.0%",
       "aquesta_setmana_kg": null,
       "propera_setmana_kg": null,
       "propera_repoblacio": null,
@@ -234,7 +195,7 @@
       "temporada": null,
       "vedaExtra": null,
       "caudal": null,
-      "embalseNivel": 88.3,
+      "embalseNivel": 88.0,
       "status": "yellow",
       "badge": "Sin datos — consultar",
       "nota": "Sense dades de cabal — consulta https://aplicacions.aca.gencat.cat/aetr/vishid/",
@@ -270,33 +231,17 @@
         ]
       },
       "vedaExtra": null,
-      "caudal": 11.2,
+      "caudal": 12.7,
       "embalseNivel": null,
       "status": "yellow",
       "badge": "Condicions límit",
-      "nota": "Cabal alt · 11.2 m³/s — vadejar amb precaució",
+      "nota": "Cabal alt · 12.7 m³/s — vadejar amb precaució",
       "aquesta_setmana_kg": null,
       "propera_setmana_kg": null,
       "propera_repoblacio": null,
       "propera_kg": null,
-      "recurrencia": "semanal",
-      "setmanes": [
-        [
-          "31/08/2026",
-          "06/09/2026",
-          100
-        ],
-        [
-          "07/09/2026",
-          "13/09/2026",
-          100
-        ],
-        [
-          "08/09/2026",
-          "20/09/2026",
-          100
-        ]
-      ]
+      "recurrencia": null,
+      "setmanes": []
     },
     {
       "name": "Barruera",
@@ -323,33 +268,17 @@
         ]
       },
       "vedaExtra": null,
-      "caudal": 5.6,
+      "caudal": 5.3,
       "embalseNivel": null,
       "status": "yellow",
       "badge": "Condicions límit",
-      "nota": "Cabal alt · 5.6 m³/s — vadejar amb precaució",
+      "nota": "Cabal alt · 5.3 m³/s — vadejar amb precaució",
       "aquesta_setmana_kg": null,
       "propera_setmana_kg": null,
       "propera_repoblacio": null,
       "propera_kg": null,
-      "recurrencia": "semanal",
-      "setmanes": [
-        [
-          "31/08/2026",
-          "06/09/2026",
-          100
-        ],
-        [
-          "07/09/2026",
-          "13/09/2026",
-          100
-        ],
-        [
-          "08/09/2026",
-          "20/09/2026",
-          100
-        ]
-      ]
+      "recurrencia": null,
+      "setmanes": []
     },
     {
       "name": "Boadella",
