@@ -1,6 +1,6 @@
 {
-  "fecha": "1 de January de 2027",
-  "hora": "14:31",
+  "fecha": "2 de January de 2027",
+  "hora": "13:01",
   "cotos": [
     {
       "name": "Anglès – El Pasteral",
@@ -56,11 +56,11 @@
       ],
       "temporada": null,
       "vedaExtra": "3er_martes",
-      "caudal": 5.3,
+      "caudal": 6.5,
       "embalseNivel": 55.3,
       "status": "green",
       "badge": "Pescable",
-      "nota": "Condicions òptimes · 5.3 m³/s · Canelles al 55.3%",
+      "nota": "Condicions òptimes · 6.5 m³/s · Canelles al 55.3%",
       "aquesta_setmana_kg": null,
       "propera_setmana_kg": null,
       "propera_repoblacio": "31/08/2027",
@@ -323,11 +323,11 @@
         ]
       },
       "vedaExtra": null,
-      "caudal": 5.3,
+      "caudal": 6.5,
       "embalseNivel": null,
       "status": "yellow",
       "badge": "Condicions límit",
-      "nota": "Cabal alt · 5.3 m³/s — vadejar amb precaució",
+      "nota": "Cabal alt · 6.5 m³/s — vadejar amb precaució",
       "aquesta_setmana_kg": null,
       "propera_setmana_kg": null,
       "propera_repoblacio": "31/08/2027",
